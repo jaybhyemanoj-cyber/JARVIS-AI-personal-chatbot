@@ -1,0 +1,143 @@
+/* JARVIS Responsive Media Queries - Zero Horizontal Overflow Guarantee */
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Tablet & Smaller Laptops (< 1024px) */
+@media (max-width: 1024px) {
+    :root {
+        --sidebar-width: 240px;
+        --drawer-width: 320px;
+    }
+
+    #sidebar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        transform: translateX(-100%);
+        transition: transform var(--transition-normal);
+    }
+
+    #sidebar.mobile-open {
+        transform: translateX(0);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .mobile-menu-btn {
+        display: flex !important;
+    }
+}
+
+/* Mobile Devices (< 768px) */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 56px;
+        --drawer-width: 100vw;
+    }
+
+    .main-header {
+        padding: 0 14px;
+    }
+
+    #chat-viewport {
+        padding: 16px 12px;
+    }
+
+    .chat-inner-container {
+        max-width: 100%;
+    }
+
+    .chat-input-wrapper {
+        padding: 8px 12px 16px;
+    }
+
+    .chat-input-container {
+        max-width: 100%;
+    }
+
+    .chat-input-card {
+        padding: 10px 12px;
+        border-radius: var(--radius-md);
+    }
+
+    .suggestion-chips {
+        flex-direction: column;
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    .chip-btn {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .orb-container {
+        width: 130px;
+        height: 130px;
+    }
+
+    .empty-title {
+        font-size: 1.35rem;
+    }
+
+    .message-wrapper.user .message-body-inner {
+        max-width: 90%;
+    }
+
+    .message-wrapper.jarvis .message-body {
+        max-width: 100%;
+    }
+
+    /* Auth Modal Split Card Mobile Responsiveness */
+    .auth-card {
+        flex-direction: column;
+        max-width: 440px;
+        min-height: auto;
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+    .auth-planet-side {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 20px 16px 12px;
+        min-height: 180px;
+    }
+
+    #planet-canvas {
+        max-height: 160px;
+    }
+
+    .auth-form-side {
+        padding: 24px 20px;
+    }
+}
+
+/* Compact Smartphones (< 480px) */
+@media (max-width: 480px) {
+    .shortcut-badge {
+        display: none;
+    }
+
+    .input-tools-left {
+        gap: 4px;
+    }
+
+    .mic-btn, .send-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .empty-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .message-action-bar {
+        flex-wrap: wrap;
+    }
+}
+

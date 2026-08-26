@@ -1,0 +1,101 @@
+Type,Category,Field,Details,Time Slot,Room
+--- PERSONAL INFORMATION ---,,,,,
+Info,Personal,Full Name,Manoj Ravikant Jaybhaye,,
+Info,Personal,Hometown,"Nanded, Maharashtra",,
+Info,Personal,Current City,Nagpur,,
+Info,Personal,Year,3rd Year,,
+Info,Personal,Course,B.Tech in Computer Science & Engineering,,
+Info,Personal,College,"S. B. Jain Institute of Technology, Management & Research, Nagpur",,
+Info,Family,Father,Ravikant,,
+Info,Family,Mother,Savita,,
+Info,Family,Sister 1,Mayuri,,
+Info,Family,Sister 2,Mohini,,
+Info,Friends,Friend 1,Vatsal,,
+Info,Friends,Friend 2,Sangam,,
+Info,Friends,Friend 3,Sarthak,,
+Info,Friends,Friend 4,Rutuja,,
+Info,Friends,Friend 5,Ayush,,
+Info,Sports,Favorite Sport,Kabaddi,,
+Info,Sports,Achievement,Gold medal with CSE team at college event,,
+Info,Relationship,Girlfriend Name,Ranu,,
+Info,Relationship,Girlfriend Birthday,July 11,,
+Info,Relationship,Website Plan,Romantic birthday website discussed,,
+Info,Relationship,Website Style,"Pastel pink, white, soft purple, glassmorphism, cute aesthetic",,
+Info,Education,Degree,B.Tech CSE,,
+Info,Education,Year,3rd Year,,
+Info,Education,GATE Target,GATE CSE 2027,,
+Info,Education,GATE Plan,12-month study plan with weekly/daily goals requested,,
+Info,Education,Subjects Studied,"Operating Systems, Computer Networks, DBMS, Data Structures, Algorithms, Computer Architecture, Java/OOP, C, SQL/PL-SQL",,
+Info,Admission,MHT-CET Percentile,69 percentile,,
+Info,Admission,MHT-CET Rank,Around 118208,,
+Info,Admission,Colleges Considered,"S. B. Jain Institute of Technology Management & Research, COSCIT Latur, Colleges in Nanded",,
+Info,Certification,NPTEL Course,Completed with 76%,,
+Info,Programming Skills,Languages,"C, Java, Python, JavaScript, SQL, PL/SQL",,
+Info,Web Skills,Frontend,"HTML5, CSS3, JavaScript, Tailwind CSS, Vanilla JS, Responsive UI/UX",,
+Info,Backend Skills,Backend,"Python Flask, REST APIs, Node.js",,
+Info,AI/ML Interests,Areas,"Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, AI Assistants, Prediction Systems",,
+Info,Computer Vision,Tools,"OpenCV, MediaPipe, WebRTC, OpenPose, PyTorch",,
+Info,Cloud/Database,Tools,"Firebase, Firebase Authentication, Firebase Database, Supabase, LocalStorage, Cloud Storage",,
+Info,APIs,Used/Explored,"Groq, OpenAI, Gemini, OpenWeather, Open-Meteo, MapMyIndia",,
+Info,Project 1,Name,JARVIS AI,,
+Info,Project 1,Tagline,Your Intelligent Personal AI Assistant,,
+Info,Project 1,Stack,"HTML, CSS, Vanilla JavaScript, Web Speech API, Web Audio API, Python Flask, REST API, Groq AI",,
+Info,Project 2,Name,Civic Guardian 2061,,
+Info,Project 2,Tagline,See it. Snap it. Fix it.,,
+Info,Project 2,Focus,"Nagpur-focused civic tech - potholes, garbage, streetlights, water leakage, drainage",,
+Info,Project 3,Name,ArogyaBandhu,,
+Info,Project 3,Focus,AI rural healthcare concept (browser-based, free APIs),,
+Info,Project 4,Name,Diabetes Prediction,,
+Info,Project 4,Focus,ML-based diabetes prediction (~80% accuracy target),,
+Info,Project 5,Name,Posture Correction App,,
+Info,Project 5,Focus,Real-time posture monitoring using MediaPipe/webcam,,
+Info,Project 6,Name,Cybersecurity/Fintech Project,,
+Info,Project 6,Focus,"Micro-lending security - fraud, credential stuffing, password hashing, MFA",,
+Info,Project 7,Name,IoT Projects,,
+Info,Project 7,Hardware,"Arduino UNO, NodeMCU, DHT11, Relay, Water Flow Sensor, Ultrasonic Sensor",,
+Info,Hackathons,Interest,Smart India Hackathon (SIH),,
+Info,Hackathons,SIH Problems Explored,"SIH26105 - Cyber Risk Quantification, SIH26131 - Crop Disease Detection, SIH26104 - Voice Cloning Detection",,
+Info,AI Coding Tools,Explored,"Antigravity, Claude, Windsurf, CodeRabbit, React Native, Expo, Firebase, Supabase, GitHub",,
+Info,Mobile Development,Stack Interest,React Native + Expo + Firebase/Supabase + GitHub + AI coding tools,,
+Info,UI/UX Preference,Style,"Modern, Clean, Premium, Attractive, Simple, Responsive, Mobile-friendly, Good animations",,
+Info,Working Style,Preferences,"Direct answers, practical explanations, step-by-step guidance, Hinglish, working implementations, accurate info",,
+--- SECTION A TIMETABLE (V SEMESTER) ---,,,,,
+Timetable,Monday,CN Lab (AK/PS/RT),,10:30 AM - 11:30 AM,M115
+Timetable,Monday,CN Lab (AK/PS/RT),,11:30 AM - 12:30 PM,M115
+Timetable,Monday,CNS (RC),,12:30 PM - 1:30 PM,M005
+Timetable,Monday,Recess,,1:30 PM - 2:30 PM,-
+Timetable,Monday,Club Hours,,2:30 PM - 3:30 PM,-
+Timetable,Monday,Club Hours,,3:30 PM - 4:30 PM,-
+Timetable,Monday,TG Slot,,4:30 PM - 5:30 PM,-
+Timetable,Tuesday,DBMS Lab (PB/SB/SD),,10:30 AM - 11:30 AM,M112
+Timetable,Tuesday,DBMS Lab (PB/SB/SD),,11:30 AM - 12:30 PM,M112
+Timetable,Tuesday,CNS (RC),,12:30 PM - 1:30 PM,M005
+Timetable,Tuesday,Recess,,1:30 PM - 2:30 PM,-
+Timetable,Tuesday,Sports / Library,,2:30 PM - 3:30 PM,-
+Timetable,Tuesday,Club Hours,,3:30 PM - 4:30 PM,-
+Timetable,Tuesday,Club Hours,,4:30 PM - 5:30 PM,-
+Timetable,Wednesday,MDM / Library,,10:30 AM - 11:30 AM,-
+Timetable,Wednesday,DAA (VG),,11:30 AM - 12:30 PM,M101
+Timetable,Wednesday,DBMS (PB),,12:30 PM - 1:30 PM,M101
+Timetable,Wednesday,Recess,,1:30 PM - 2:30 PM,-
+Timetable,Wednesday,CN (AK),,2:30 PM - 3:30 PM,M105
+Timetable,Wednesday,Forum Activity,,3:30 PM - 4:30 PM,-
+Timetable,Wednesday,Forum Activity,,4:30 PM - 5:30 PM,-
+Timetable,Thursday,DAA Lab (VG/AK/RJ),,10:30 AM - 11:30 AM,M005
+Timetable,Thursday,DAA Lab (VG/AK/RJ),,11:30 AM - 12:30 PM,M005
+Timetable,Thursday,DBMS (PB),,12:30 PM - 1:30 PM,M005
+Timetable,Thursday,Recess,,1:30 PM - 2:30 PM,-
+Timetable,Thursday,CN (AK),,2:30 PM - 3:30 PM,M101
+Timetable,Thursday,MDM / Library,,3:30 PM - 4:30 PM,-
+Timetable,Thursday,MDM / Library,,4:30 PM - 5:30 PM,-
+Timetable,Friday,MDM / Library,,10:30 AM - 11:30 AM,-
+Timetable,Friday,DBMS (PB),,11:30 AM - 12:30 PM,M105
+Timetable,Friday,DAA (VG),,12:30 PM - 1:30 PM,M105
+Timetable,Friday,Recess,,1:30 PM - 2:30 PM,-
+Timetable,Friday,CN (AK),,2:30 PM - 3:30 PM,M101
+Timetable,Friday,MDM / Library,,3:30 PM - 4:30 PM,-
+Timetable,Friday,MDM / Library,,4:30 PM - 5:30 PM,-
+Timetable,Saturday,CNS Lab (RC/AYS/AP),,10:30 AM - 11:30 AM,M115
+Timetable,Saturday,CNS Lab (RC/AYS/AP),,11:30 AM - 12:30 PM,M115
+Timetable,Saturday,DAA (VG),,12:30 PM - 1:30 PM,M005
+Timetable,Saturday,CNS (RC) / Open Elective - III,,1:30 PM onwards,M001
