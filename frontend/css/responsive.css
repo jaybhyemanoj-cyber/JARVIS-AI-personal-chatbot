@@ -295,8 +295,8 @@ html, body {
     /* Auth Modal Responsiveness */
     .auth-card {
         flex-direction: column;
-        width: 92vw;
-        max-width: 400px;
+        width: 94vw;
+        max-width: 440px;
         max-height: 90vh;
         overflow-y: auto;
         border-radius: 16px;
@@ -304,17 +304,28 @@ html, body {
 
     .auth-planet-side {
         border-right: none;
-        border-bottom: 1px solid var(--border);
-        padding: 16px 12px 8px;
-        min-height: 150px;
+        border-bottom: 1px solid rgba(0, 229, 255, 0.15);
+        padding: 16px 12px 10px;
+        min-height: 140px;
     }
 
     #planet-canvas {
-        max-height: 140px;
+        max-height: 130px;
+    }
+
+    .futuristic-logo-wrap {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 6px;
+    }
+
+    .planet-brand-title {
+        font-size: 1.15rem;
+        letter-spacing: 2px;
     }
 
     .auth-form-side {
-        padding: 20px 16px;
+        padding: 24px 20px;
     }
 
     .message-action-bar {
